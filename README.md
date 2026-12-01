@@ -4,6 +4,7 @@
 
 **Gera a estrutura de um servidor Model Context Protocol (MCP) em segundos.**
 
+[![CI](https://img.shields.io/github/actions/workflow/status/RaihNoDev2/mcp-scaffold/ci.yml?style=for-the-badge&labelColor=0D1117&logo=github)](../../actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-DC5368?style=for-the-badge&labelColor=0D1117)](./LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0D1117)](https://www.typescriptlang.org)
 [![MCP](https://img.shields.io/badge/MCP-compatible-9F3047?style=for-the-badge&labelColor=0D1117)](https://modelcontextprotocol.io)
