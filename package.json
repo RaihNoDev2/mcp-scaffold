@@ -1,0 +1,33 @@
+{
+  "name": "@raihnodev/mcp-scaffold",
+  "version": "1.0.0",
+  "description": "CLI que gera a estrutura de um servidor Model Context Protocol (MCP) em TypeScript, pronto para usar.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "mcp-scaffold": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test"
+  },
+  "keywords": ["mcp", "model-context-protocol", "scaffold", "generator", "cli", "ai", "typescript"],
+  "author": "RaihNoDev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RaihNoDev2/mcp-scaffold.git"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
